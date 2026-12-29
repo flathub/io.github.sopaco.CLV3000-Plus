@@ -31,8 +31,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/sopaco/CLV3000-Plus/archive/refs/tags/linux_flathub_1.3.1.tar.gz",
-          "sha256": "eef3cc84359613796bdd09876a164192bb89509848981d2314cfcbb0c7a77586",
+          "url": "https://github.com/sopaco/CLV3000-Plus/archive/refs/tags/linux_flathub_1.5.1.tar.gz",
+          "sha256": "2a510658ae7ed5146a668f19863db97a6ca6885b8de72907675f0d87863c1680",
           "strip-components": 1
         },
         "cargo-sources.json",
